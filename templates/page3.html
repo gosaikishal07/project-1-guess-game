@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='page3.css') }}">
+</head>
+<body>
+    <div class = "main_center">
+        <div class = "emoji">
+            <p>🎉</p>
+        </div>
+
+        <h2> Congratulations!!!!🎉</h2>
+        <pre>
+            You guessed correctly in:
+                   {{attempt}} attempts
+        </pre>
+ <a href="{{ url_for('page1') }}" class="new_player">
+    New Player
+</a>
+
+<a href="{{ url_for('play_again') }}" class="play_again">
+    Play Again
+</a>
+    </div>
+</body>
+</html>

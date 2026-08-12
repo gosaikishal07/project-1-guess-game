@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='page1.css') }}">
+</head>
+<body>
+   
+<div class="main_center">
+
+    <div class="circle">
+        <p>Let's play</p>
+    </div>
+<br>
+    <form action="/submit" method="POST">
+
+        <label for="name">Enter your name:</label><br>
+
+        <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Your name"
+            required
+        ><br>
+
+        <button type="submit">Play</button>
+
+    </form>
+
+</div>
+</body>
+</html>
